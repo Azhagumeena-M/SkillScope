@@ -36,7 +36,7 @@ const FacultyDashboard = () => {
   const fetchStudents = async () => {
     try {
       const res = await axios.get(
-        "http://localhost:5000/api/faculty/dashboard"
+        "https://skillscope-backend-lj6s.onrender.com/api/faculty/dashboard"
       );
 
       setStudents(res.data);

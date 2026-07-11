@@ -27,7 +27,7 @@ function ResumeUpload() {
 
     try {
       const res = await axios.post(
-        "http://localhost:5000/api/resume",
+        "https://skillscope-backend-lj6s.onrender.com/api/resume",
         formData
       );
 

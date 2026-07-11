@@ -87,7 +87,7 @@ const fetchDashboard=async()=>{
 try{
 
 const res=await axios.get(
-"http://localhost:5000/api/admin/dashboard"
+"https://skillscope-backend-lj6s.onrender.com/api/admin/dashboard"
 );
 
 
@@ -119,7 +119,7 @@ try{
 
 
 await axios.post(
-"http://localhost:5000/api/students",
+"https://skillscope-backend-lj6s.onrender.com/api/students",
 studentData
 );
 
@@ -178,7 +178,7 @@ try{
 
 
 await axios.post(
-"http://localhost:5000/api/faculty/register",
+"https://skillscope-backend-lj6s.onrender.com/api/faculty/register",
 facultyData
 );
 

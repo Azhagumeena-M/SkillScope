@@ -48,7 +48,7 @@ const handleResumeUpload = async (e) => {
 
     // Upload Resume
     const res = await axios.post(
-      "http://localhost:5000/api/resume",
+      "https://skillscope-backend-lj6s.onrender.com/api/resume",
       formData,
       {
         headers: {
@@ -65,7 +65,7 @@ const handleResumeUpload = async (e) => {
 
     // Analyze Resume
     const analysisRes = await axios.post(
-      "http://localhost:5000/api/analysis/analyze",
+      "https://skillscope-backend-lj6s.onrender.com/api/analysis/analyze",
       { resumeId }
     );
 
@@ -80,7 +80,7 @@ const handleResumeUpload = async (e) => {
 
     // 👇 ADD THIS PART
    const internshipRes = await axios.post(
-  "http://localhost:5000/api/internships/recommend",
+  "https://skillscope-backend-lj6s.onrender.com/api/internships/recommend",
   {
     skills: analysis.skills,
   }

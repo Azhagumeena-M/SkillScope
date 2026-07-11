@@ -19,8 +19,8 @@ export default function RegisterPage() {
     try {
       const url =
   role === "student"
-    ? "http://localhost:5000/api/students"
-    : "http://localhost:5000/api/faculty/register";
+    ? "https://skillscope-backend-lj6s.onrender.com/api/students"
+    : "https://skillscope-backend-lj6s.onrender.com/api/faculty/register";
 
 const res = await axios.post(url, formData);
       setMessage("✅ Registered successfully!");

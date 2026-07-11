@@ -2,7 +2,7 @@
 
 import axios from "axios";
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://skillscope-backend-lj6s.onrender.com/api";
 
 export const registerStudent = (studentData) => {
   return axios.post(`${API_BASE}/students`, studentData);

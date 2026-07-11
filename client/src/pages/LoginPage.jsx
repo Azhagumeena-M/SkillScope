@@ -16,7 +16,7 @@ export default function LoginPage() {
     setError("");
 
     try {
-      const res = await axios.post("http://localhost:5000/api/auth/login", {
+      const res = await axios.post("https://skillscope-backend-lj6s.onrender.com/api/auth/login", {
         email,
         password,
         role,
