@@ -13,7 +13,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://your-vercel-domain.vercel.app"
+      "https://skill-scope-6pse.vercel.app",
     ],
     credentials: true,
   })
