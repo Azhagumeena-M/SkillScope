@@ -5,7 +5,7 @@ const path = require("path");
 const fs = require("fs");
 const { uploadResume } = require("../controllers/resumeController");
 
-// Create uploads/resumes folder if it doesn't exist
+// Ensure uploads/resumes exists
 const uploadDir = path.join(__dirname, "../uploads/resumes");
 
 if (!fs.existsSync(uploadDir)) {
@@ -16,7 +16,6 @@ const storage = multer.diskStorage({
   destination: (req, file, cb) => {
     cb(null, uploadDir);
   },
-
   filename: (req, file, cb) => {
     cb(null, Date.now() + "-" + file.originalname);
   },
