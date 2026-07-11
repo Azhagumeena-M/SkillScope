@@ -1,0 +1,83 @@
+/* RegisterPage.css */
+
+.register-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #fff3e0, #e3f2fd);
+  padding: 20px;
+}
+.full-screen-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+  padding: 200px;
+}
+
+.register-box {
+  background-color: white;
+  padding: 35px 30px;
+  border-radius: 14px;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.register-heading {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.register-sub {
+  text-align: center;
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-form label {
+  margin: 10px 0 5px;
+  font-weight: 600;
+}
+
+.register-form input,
+.register-form select {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.register-form input:focus,
+.register-form select:focus {
+  border-color: #003366;
+  outline: none;
+}
+
+.register-form button {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-form button:hover {
+  background-color: #002244;
+}

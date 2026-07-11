@@ -1,0 +1,359 @@
+/* ============================= */
+/* FACULTY DASHBOARD */
+/* ============================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f7fb;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ============================= */
+/* MAIN LAYOUT */
+/* ============================= */
+
+.faculty-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+/* ============================= */
+/* SIDEBAR */
+/* ============================= */
+
+.sidebar {
+  width: 0;
+  overflow: hidden;
+  background: #0f172a;
+  color: white;
+  transition: 0.3s;
+}
+
+.sidebar.open {
+  width: 240px;
+  padding: 25px 15px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 28px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+  color: white;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  transition: .3s;
+  font-size: 16px;
+}
+
+.sidebar nav a:hover {
+  background: #2563eb;
+}
+
+/* ============================= */
+/* MAIN CONTENT */
+/* ============================= */
+
+.main-content {
+  flex: 1;
+  padding: 25px;
+}
+
+/* ============================= */
+/* TOPBAR */
+/* ============================= */
+
+.topbar {
+  background: white;
+  border-radius: 12px;
+  padding: 18px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.topbar h1 {
+  color: #0f172a;
+}
+
+.hamburger {
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* ============================= */
+/* SUMMARY CARDS */
+/* ============================= */
+
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.summary-card {
+  flex: 1;
+  min-width: 220px;
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,.12);
+}
+
+.summary-card h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.summary-card h2 {
+  font-size: 36px;
+}
+
+.summary-card.total {
+  background: linear-gradient(135deg,#2563eb,#1e40af);
+}
+
+.summary-card.internship {
+  background: linear-gradient(135deg,#10b981,#059669);
+}
+
+/* ============================= */
+/* FILTERS */
+/* ============================= */
+
+.filter-section {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.filter-section select {
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  background: white;
+  min-width: 180px;
+}
+
+/* ============================= */
+/* SKILL DISTRIBUTION */
+/* ============================= */
+
+.skill-distribution {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.08);
+}
+
+.skill-distribution h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #0f172a;
+}
+
+.chart-box {
+  width: 100%;
+  height: 350px;
+}
+
+/* ============================= */
+/* SKILL TAGS */
+/* ============================= */
+
+.skill-tags {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.skill-tag {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: .3s;
+  font-weight: 600;
+}
+
+.skill-tag:hover {
+  background: #1d4ed8;
+}
+
+/* ============================= */
+/* STUDENT SECTIONS */
+/* ============================= */
+
+.skill-students,
+.all-students {
+  background: white;
+  margin-top: 30px;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.08);
+}
+
+.skill-students h2,
+.all-students h2 {
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+/* ============================= */
+/* SECTION HEADER */
+/* ============================= */
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ============================= */
+/* CLEAR BUTTON */
+/* ============================= */
+
+.clear-btn {
+  border: none;
+  background: crimson;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.clear-btn:hover {
+  background: darkred;
+}
+
+/* ============================= */
+/* TABLE */
+/* ============================= */
+
+.student-table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.student-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.student-table th {
+  background: #2563eb;
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+
+.student-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.student-table tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.student-table tr:hover {
+  background: #eff6ff;
+}
+
+/* ============================= */
+/* SKILL BADGES */
+/* ============================= */
+
+.skill-badge {
+  display: inline-block;
+  margin: 3px;
+  padding: 6px 12px;
+  background: #10b981;
+  color: white;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media(max-width:900px){
+
+.summary-cards{
+flex-direction:column;
+}
+
+.filter-section{
+flex-direction:column;
+}
+
+.filter-section select{
+width:100%;
+}
+
+.topbar h1{
+font-size:22px;
+}
+
+.sidebar.open{
+width:200px;
+}
+
+}
+
+@media(max-width:600px){
+
+.main-content{
+padding:15px;
+}
+
+.summary-card h2{
+font-size:28px;
+}
+
+.summary-card h3{
+font-size:16px;
+}
+
+.student-table table{
+font-size:13px;
+}
+
+.skill-tag{
+font-size:12px;
+padding:8px 12px;
+}
+
+}

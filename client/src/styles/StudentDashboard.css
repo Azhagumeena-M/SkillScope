@@ -1,0 +1,223 @@
+/* ===== MAIN LAYOUT ===== */
+.dashboard-wrapper {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f9ff;
+  color: #000; /* 🔥 GLOBAL FIX */
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 0;
+  background-color: #003366;
+  color: white;
+  overflow-x: hidden;
+  transition: width 0.3s ease;
+  padding-top: 20px;
+}
+
+.sidebar.open {
+  width: 160px;
+  padding-left: 15px;
+}
+
+.sidebar h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.sidebar nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.sidebar nav a:hover {
+  background-color: #005199;
+}
+
+/* ===== MAIN CONTENT ===== */
+.dashboard-main {
+  flex-grow: 1;
+  padding: 20px;
+  color: #000; /* 🔥 FIX TEXT */
+}
+
+/* ===== TOPBAR ===== */
+.topbar {
+  display: flex;
+  align-items: center;
+}
+
+.hamburger {
+  font-size: 20px;
+  background: white;
+  color: black;
+  border: 1px solid #333;
+  padding: 6px 10px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* ===== HEADER ===== */
+.dashboard-header {
+  margin-top: 10px;
+}
+
+.app-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #003366;
+}
+
+.green {
+  color: #2e7d32;
+}
+
+.dashboard-welcome {
+  font-size: 20px;
+  color: #444;
+}
+
+/* ===== RESUME UPLOAD ===== */
+.resume-upload-section {
+  background: #ffffff;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #000;
+}
+
+.resume-upload-section input {
+  margin-top: 10px;
+}
+
+.upload-success {
+  color: green;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ===== SKILLS SECTION ===== */
+.skills-section {
+  margin-top: 25px;
+  padding: 20px;
+  background: #e8f5e9;
+  border-radius: 10px;
+  font-size: 18px;
+  color: #1b5e20;
+}
+
+.skills-section ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.skills-section li {
+  margin-bottom: 5px;
+}
+
+/* ===== STATUS SECTION ===== */
+.status-section {
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff3e0;
+  border-radius: 10px;
+  font-size: 18px;
+  color: #e65100;
+}
+
+.chart-placeholder {
+  height: 120px;
+  background: #ffffff;
+  border: 2px dashed #aaa;
+  margin: 10px 0;
+  border-radius: 8px;
+  text-align: center;
+  line-height: 120px;
+  color: #777;
+  font-style: italic;
+}
+
+.ai-feedback {
+  margin-top: 10px;
+  font-weight: 500;
+  color: #222;
+}
+
+/* ===== INTERNSHIP SECTION ===== */
+.internship-footer {
+  margin-top: 30px;
+  background-color: #e3f2fd;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 18px;
+  color: #0d47a1;
+}
+
+.internship-footer ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.internship-footer li {
+  margin-bottom: 5px;
+}
+
+/* ===== PLACEHOLDER TEXT ===== */
+.placeholder-text {
+  color: #555;
+  font-style: italic;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .sidebar.open {
+    width: 100%;
+    position: absolute;
+    height: 100%;
+    z-index: 10;
+    top: 0;
+    left: 0;
+  }
+
+  .dashboard-main {
+    padding: 15px;
+  }
+}
+
+.internship-card{
+  background:#ffffff;
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:15px;
+  margin:15px 0;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.internship-card h3{
+  color:#1e88e5;
+  margin-bottom:10px;
+}
+
+.apply-btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:10px 20px;
+  background:#28a745;
+  color:white;
+  text-decoration:none;
+  border-radius:6px;
+}
+
+.apply-btn:hover{
+  background:#218838;
+}
